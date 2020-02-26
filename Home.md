@@ -10,7 +10,7 @@
    </tr>
    <tr>
     <td>1</td>
-    <td>[Создание таблиц](https://github.com/SGCube/IU7-Databases/wiki/Lab-%E2%84%961)</th>
+    <td>[Создание таблиц](https://github.com/SGCube/IU7-Databases/wiki/Lab1)</th>
     <td>✔️</th>
    </tr>
    <tr>
