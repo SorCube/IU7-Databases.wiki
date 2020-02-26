@@ -20,17 +20,17 @@
    </tr>
    <tr>
     <td>3</td>
-    <td>[SQL модули](Лабораторная работа №3)</th>
+    <td><a href="https://github.com/SGCube/IU7-Databases/wiki/Lab3">SQL модули</a></th>
     <td>✔️</th>
    </tr>
    <tr>
     <td>4</td>
-    <td>[SQL CLR](Лабораторная работа №4)</th>
+    <td><a href="https://github.com/SGCube/IU7-Databases/wiki/Lab4">SQL CLR</a></th>
     <td>✔️</th>
    </tr>
    <tr>
     <td>5</td>
-    <td>[Использование XML с базами данных](Лабораторная работа №5)</th>
+    <td><a href="https://github.com/SGCube/IU7-Databases/wiki/Lab5">Использование XML с базами данных</a></th>
     <td>✔️</th>
    </tr>
    <tr>
