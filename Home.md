@@ -14,7 +14,7 @@
    </tr>
    <tr>
     <td>1</td>
-    <td>[Создание таблиц](https://github.com/SGCube/IU7-Databases/wiki/Lab1)</th>
+    <td><a href="https://github.com/SGCube/IU7-Databases/wiki/Lab1">Создание таблиц</a></td>
     <td>✔️</th>
    </tr>
    <tr>
