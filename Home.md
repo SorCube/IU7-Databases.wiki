@@ -2,10 +2,6 @@
 
 ### Лабораторные работы
 
-|ЛР|Тема|Состояние|
-|--|----|---------|
-|1|[Создание таблиц](https://github.com/SGCube/IU7-Databases/wiki/Lab1)|✔️|
-
 <table>
    <tr>
     <th>ЛР</th>
@@ -19,7 +15,7 @@
    </tr>
    <tr>
     <td>2</td>
-    <td>[SQL запросы](Лабораторная работа №2)</th>
+    <td><a href="https://github.com/SGCube/IU7-Databases/wiki/Lab2">SQL запросы</a></th>
     <td>✔️</th>
    </tr>
    <tr>
